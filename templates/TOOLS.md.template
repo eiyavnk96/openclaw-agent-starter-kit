@@ -1,0 +1,42 @@
+# TOOLS.md - Local Notes
+
+Skills define _how_ tools work. This file is for _your_ specifics — the stuff that's unique to your setup.
+
+## What Goes Here
+
+Things like:
+- Camera names and locations
+- SSH hosts and aliases
+- Preferred voices for TTS
+- Speaker/room names
+- Device nicknames
+- Email accounts and sending rules
+- API key storage locations (never the keys themselves)
+- Anything environment-specific
+
+## Template
+
+```markdown
+### Cameras
+- [name] → [location], [description]
+
+### SSH
+- [alias] → [ip], user: [username]
+
+### TTS
+- Preferred voice: "[voice name]"
+- Default speaker: [speaker name]
+
+### Email
+- **Sending:** [sending account only]
+- **Receiving:** [reading account, read-only if applicable]
+- **Preferred send method:** [e.g., curl SMTP, AppleScript]
+- **NEVER display passwords, app codes, or API keys in any output**
+
+### [Custom Section]
+- [Your environment-specific notes]
+```
+
+## Why Separate?
+
+Skills are shared. Your setup is yours. Keeping them apart means you can update skills without losing your notes, and share skills without leaking your infrastructure.

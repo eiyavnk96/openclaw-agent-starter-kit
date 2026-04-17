@@ -1,0 +1,17 @@
+# HEARTBEAT.md - Periodic Task Checklist
+
+_Keep this file empty (or with only comments) to skip heartbeat API calls._
+_Add tasks below when you want the agent to check something periodically._
+
+## Checklist
+
+- [ ] **Emails** — Any urgent unread messages? (check every 1-2 hours)
+- [ ] **Calendar** — Upcoming events in next 24-48h? (check every 4-6 hours)
+- [ ] **[Custom task]** — [Description of what to check and how often]
+
+## Notes
+
+- Rotate through tasks — don't check all of them every heartbeat
+- 2-4 checks per day is usually enough
+- Stay quiet during late night (23:00-08:00) unless urgent
+- If nothing changed since last check, respond HEARTBEAT_OK
